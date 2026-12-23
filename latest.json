@@ -1,34 +1,34 @@
 {
   "source": "Binance",
-  "updated_at": "2026-12-23T01:28:44.516430+00:00",
+  "updated_at": "2026-12-23T07:46:03.958878+00:00",
   "assets": {
     "BTC": {
-      "price": 47330.85,
-      "change_24h": 5.401
+      "price": 47401.86,
+      "change_24h": 5.558
     },
     "ETH": {
-      "price": 1523.45,
-      "change_24h": 2.943
+      "price": 1527.62,
+      "change_24h": 5.247
     },
     "SOL": {
-      "price": 59.12,
-      "change_24h": 2.692
+      "price": 59.11,
+      "change_24h": 3.811
     },
     "BNB": {
-      "price": 454.8,
-      "change_24h": 3.27
+      "price": 450.8,
+      "change_24h": 2.828
     },
     "XRP": {
-      "price": 0.7698,
-      "change_24h": 2.531
+      "price": 0.7728,
+      "change_24h": 4.235
     },
     "DOGE": {
-      "price": 0.04999,
-      "change_24h": 5.531
+      "price": 0.04953,
+      "change_24h": 5.204
     },
     "ADA": {
-      "price": 0.1271,
-      "change_24h": 1.194
+      "price": 0.1269,
+      "change_24h": 3.003
     }
   }
 }
